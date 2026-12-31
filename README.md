@@ -3,9 +3,23 @@
 Veri Tabanı Programlama 2 dönem ödevi. Bir hosting firmasının müşteri, paket, sunucu, hizmet, fatura, ödeme ve destek
 süreçlerini **SQL Server (T-SQL)** üzerinde yürüten veritabanı ve onu kullanan **Node.js + Express** web uygulaması.
 
-- Canlı demo: https://vt2.chelfor.com (ana sayfa) · https://vt2.chelfor.com/panel (veritabanı paneli, parolalı)
-- Rapor: [`docs/rapor.pdf`](docs/rapor.pdf) · Sunum soruları: [`docs/sunum-sorulari.md`](docs/sunum-sorulari.md)
-- Test sonuçları: [`docs/test-sonuclari.md`](docs/test-sonuclari.md)
+## Teslim içeriği
+
+| Ne | Nerede |
+|---|---|
+| **Proje raporu (PDF, 50 sayfa)** | [`Rapor.pdf`](Rapor.pdf) |
+| Uygulama dokümantasyonu | bu sayfa (README) |
+| Veritabanı kodları (T-SQL) | [`sql/`](sql/) — tek dosyada: [`sql/tum_kurulum.sql`](sql/tum_kurulum.sql) |
+| Web uygulaması kodları | [`server/`](server/) (Node.js / Express), [`public/`](public/) (HTML, CSS, JS) |
+| Testler ve sonuçları | [`test/`](test/), [`docs/test-sonuclari.md`](docs/test-sonuclari.md) |
+| Ekran görüntüleri | [`docs/ekran/`](docs/ekran/) |
+| ER diyagramı | [`public/img/er.svg`](public/img/er.svg) |
+| Sunum soruları ve cevapları | [`docs/sunum-sorulari.md`](docs/sunum-sorulari.md) |
+| Canlı demo | https://vt2.chelfor.com (ana sayfa) · https://vt2.chelfor.com/panel (veritabanı paneli, parolalı) |
+
+![ER diyagramı](public/img/er.svg)
+
+![Veritabanı paneli](docs/ekran/13-panel-satin-al.png)
 
 “Poyraz Hosting” kurgusal bir markadır; gerçek satış ya da ödeme yapılmaz.
 
@@ -68,6 +82,7 @@ server/     app.js (Express, API)   db.js (bağlantı)   eylemler.js (paneldeki 
 public/     index.html (ana sayfa)  panel.html (veritabanı paneli)  css/  js/  img/er.svg
 scripts/    kur.js (kurulum)  sifre.js (panel parolası)  birlestir.js (tum_kurulum.sql üretir)
 test/       test.js (veritabanı testleri)  api-test.js (HTTP testleri)
+Rapor.pdf   proje raporu
 docs/       rapor.pdf  rapor.html  sunum-sorulari.md  test-sonuclari.md  ekran/ (ekran görüntüleri)
 ```
 
