@@ -1,0 +1,196 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 870" role="img" aria-label="Varlık ilişki diyagramı: 8 tablo, 7 yabancı anahtar" font-family="Segoe UI, system-ui, Arial, sans-serif">
+<style>.er-zemin{fill:#fff}.er-kutu{fill:#fff;stroke:#b8c4bc;stroke-width:1.2}.er-bas{fill:#0a6b5e}.er-basyazi{fill:#fff;font-weight:700;font-size:15px}.er-kolon{fill:#10201d;font-size:13px}.er-anahtar{font-size:10.5px;font-weight:700;font-family:Consolas,monospace}.er-pk{fill:#9a5b00}.er-fk{fill:#1d5fa8}.er-uq{fill:#51645f}.er-cizgi{fill:none;stroke:#51645f;stroke-width:1.6}.er-kesik{stroke-dasharray:6 4}.er-kard{fill:#0a6b5e;font-size:13px;font-weight:800;font-family:Consolas,monospace}.er-not{fill:#51645f;font-size:12px}.er-ayrac{stroke:#e3e9e4;stroke-width:1}</style>
+<rect class="er-zemin" width="1020" height="870"/>
+<path class="er-cizgi" d="M280,75 H332 V97 H385"/>
+<text class="er-kard" x="288" y="69">1</text>
+<text class="er-kard" x="370" y="91">N</text>
+<path class="er-cizgi" d="M740,75 H690 V119 H635"/>
+<text class="er-kard" x="726" y="69">1</text>
+<text class="er-kard" x="643" y="113">N</text>
+<path class="er-cizgi" d="M740,385 H665 V141 H635"/>
+<text class="er-kard" x="726" y="379">1</text>
+<text class="er-kard" x="643" y="157">N</text>
+<path class="er-cizgi" d="M510,248 V330"/>
+<text class="er-kard" x="518" y="264">1</text>
+<text class="er-kard" x="518" y="324">N</text>
+<path class="er-cizgi" d="M510,548 V630"/>
+<text class="er-kard" x="518" y="564">1</text>
+<text class="er-kard" x="518" y="624">N</text>
+<path class="er-cizgi" d="M155,248 V330"/>
+<text class="er-kard" x="163" y="264">1</text>
+<text class="er-kard" x="163" y="324">N</text>
+<path class="er-cizgi er-kesik" d="M420,248 V300 H320 V419 H280"/>
+<text class="er-kard" x="428" y="264">1</text>
+<text class="er-kard" x="288" y="413">N</text>
+<rect class="er-kutu" x="30" y="30" width="250" height="218" rx="8"/>
+<path class="er-bas" d="M30,64 V38 a8,8 0 0 1 8,-8 H272 a8,8 0 0 1 8,8 V64 Z"/>
+<text class="er-basyazi" x="42" y="52">Musteri</text>
+<text class="er-anahtar er-pk" x="42" y="81">PK</text>
+<text class="er-kolon" x="70" y="81" font-weight="700">MusteriID</text>
+<line class="er-ayrac" x1="31" x2="279" y1="88" y2="88"/>
+<text class="er-kolon" x="70" y="103">Ad</text>
+<line class="er-ayrac" x1="31" x2="279" y1="110" y2="110"/>
+<text class="er-kolon" x="70" y="125">Soyad</text>
+<line class="er-ayrac" x1="31" x2="279" y1="132" y2="132"/>
+<text class="er-anahtar er-uq" x="42" y="147">UQ</text>
+<text class="er-kolon" x="70" y="147">Eposta</text>
+<line class="er-ayrac" x1="31" x2="279" y1="154" y2="154"/>
+<text class="er-kolon" x="70" y="169">Telefon</text>
+<line class="er-ayrac" x1="31" x2="279" y1="176" y2="176"/>
+<text class="er-kolon" x="70" y="191">Sehir</text>
+<line class="er-ayrac" x1="31" x2="279" y1="198" y2="198"/>
+<text class="er-kolon" x="70" y="213">KayitTarihi</text>
+<line class="er-ayrac" x1="31" x2="279" y1="220" y2="220"/>
+<text class="er-kolon" x="70" y="235">Aktif</text>
+<rect class="er-kutu" x="385" y="30" width="250" height="218" rx="8"/>
+<path class="er-bas" d="M385,64 V38 a8,8 0 0 1 8,-8 H627 a8,8 0 0 1 8,8 V64 Z"/>
+<text class="er-basyazi" x="397" y="52">Hizmet</text>
+<text class="er-anahtar er-pk" x="397" y="81">PK</text>
+<text class="er-kolon" x="425" y="81" font-weight="700">HizmetID</text>
+<line class="er-ayrac" x1="386" x2="634" y1="88" y2="88"/>
+<text class="er-anahtar er-fk" x="397" y="103">FK</text>
+<text class="er-kolon" x="425" y="103">MusteriID</text>
+<line class="er-ayrac" x1="386" x2="634" y1="110" y2="110"/>
+<text class="er-anahtar er-fk" x="397" y="125">FK</text>
+<text class="er-kolon" x="425" y="125">PaketID</text>
+<line class="er-ayrac" x1="386" x2="634" y1="132" y2="132"/>
+<text class="er-anahtar er-fk" x="397" y="147">FK</text>
+<text class="er-kolon" x="425" y="147">SunucuID</text>
+<line class="er-ayrac" x1="386" x2="634" y1="154" y2="154"/>
+<text class="er-anahtar er-uq" x="397" y="169">UQ</text>
+<text class="er-kolon" x="425" y="169">AlanAdi</text>
+<line class="er-ayrac" x1="386" x2="634" y1="176" y2="176"/>
+<text class="er-kolon" x="425" y="191">BaslangicTarihi</text>
+<line class="er-ayrac" x1="386" x2="634" y1="198" y2="198"/>
+<text class="er-kolon" x="425" y="213">BitisTarihi</text>
+<line class="er-ayrac" x1="386" x2="634" y1="220" y2="220"/>
+<text class="er-kolon" x="425" y="235">Durum</text>
+<rect class="er-kutu" x="740" y="30" width="250" height="262" rx="8"/>
+<path class="er-bas" d="M740,64 V38 a8,8 0 0 1 8,-8 H982 a8,8 0 0 1 8,8 V64 Z"/>
+<text class="er-basyazi" x="752" y="52">Paket</text>
+<text class="er-anahtar er-pk" x="752" y="81">PK</text>
+<text class="er-kolon" x="780" y="81" font-weight="700">PaketID</text>
+<line class="er-ayrac" x1="741" x2="989" y1="88" y2="88"/>
+<text class="er-anahtar er-uq" x="752" y="103">UQ</text>
+<text class="er-kolon" x="780" y="103">PaketAdi</text>
+<line class="er-ayrac" x1="741" x2="989" y1="110" y2="110"/>
+<text class="er-kolon" x="780" y="125">Kategori</text>
+<line class="er-ayrac" x1="741" x2="989" y1="132" y2="132"/>
+<text class="er-kolon" x="780" y="147">DiskGB</text>
+<line class="er-ayrac" x1="741" x2="989" y1="154" y2="154"/>
+<text class="er-kolon" x="780" y="169">TrafikGB</text>
+<line class="er-ayrac" x1="741" x2="989" y1="176" y2="176"/>
+<text class="er-kolon" x="780" y="191">SiteSayisi</text>
+<line class="er-ayrac" x1="741" x2="989" y1="198" y2="198"/>
+<text class="er-kolon" x="780" y="213">EpostaSayisi</text>
+<line class="er-ayrac" x1="741" x2="989" y1="220" y2="220"/>
+<text class="er-kolon" x="780" y="235">AylikFiyat</text>
+<line class="er-ayrac" x1="741" x2="989" y1="242" y2="242"/>
+<text class="er-kolon" x="780" y="257">OneCikan</text>
+<line class="er-ayrac" x1="741" x2="989" y1="264" y2="264"/>
+<text class="er-kolon" x="780" y="279">Aktif</text>
+<rect class="er-kutu" x="740" y="340" width="250" height="174" rx="8"/>
+<path class="er-bas" d="M740,374 V348 a8,8 0 0 1 8,-8 H982 a8,8 0 0 1 8,8 V374 Z"/>
+<text class="er-basyazi" x="752" y="362">Sunucu</text>
+<text class="er-anahtar er-pk" x="752" y="391">PK</text>
+<text class="er-kolon" x="780" y="391" font-weight="700">SunucuID</text>
+<line class="er-ayrac" x1="741" x2="989" y1="398" y2="398"/>
+<text class="er-anahtar er-uq" x="752" y="413">UQ</text>
+<text class="er-kolon" x="780" y="413">SunucuAdi</text>
+<line class="er-ayrac" x1="741" x2="989" y1="420" y2="420"/>
+<text class="er-anahtar er-uq" x="752" y="435">UQ</text>
+<text class="er-kolon" x="780" y="435">IPAdresi</text>
+<line class="er-ayrac" x1="741" x2="989" y1="442" y2="442"/>
+<text class="er-kolon" x="780" y="457">Lokasyon</text>
+<line class="er-ayrac" x1="741" x2="989" y1="464" y2="464"/>
+<text class="er-kolon" x="780" y="479">Kapasite</text>
+<line class="er-ayrac" x1="741" x2="989" y1="486" y2="486"/>
+<text class="er-kolon" x="780" y="501">Durum</text>
+<rect class="er-kutu" x="385" y="330" width="250" height="218" rx="8"/>
+<path class="er-bas" d="M385,364 V338 a8,8 0 0 1 8,-8 H627 a8,8 0 0 1 8,8 V364 Z"/>
+<text class="er-basyazi" x="397" y="352">Fatura</text>
+<text class="er-anahtar er-pk" x="397" y="381">PK</text>
+<text class="er-kolon" x="425" y="381" font-weight="700">FaturaID</text>
+<line class="er-ayrac" x1="386" x2="634" y1="388" y2="388"/>
+<text class="er-anahtar er-fk" x="397" y="403">FK</text>
+<text class="er-kolon" x="425" y="403">HizmetID</text>
+<line class="er-ayrac" x1="386" x2="634" y1="410" y2="410"/>
+<text class="er-kolon" x="425" y="425">FaturaTarihi</text>
+<line class="er-ayrac" x1="386" x2="634" y1="432" y2="432"/>
+<text class="er-kolon" x="425" y="447">SonOdemeTarihi</text>
+<line class="er-ayrac" x1="386" x2="634" y1="454" y2="454"/>
+<text class="er-kolon" x="425" y="469">Tutar</text>
+<line class="er-ayrac" x1="386" x2="634" y1="476" y2="476"/>
+<text class="er-kolon" x="425" y="491">Durum</text>
+<line class="er-ayrac" x1="386" x2="634" y1="498" y2="498"/>
+<text class="er-kolon" x="425" y="513">Aciklama</text>
+<line class="er-ayrac" x1="386" x2="634" y1="520" y2="520"/>
+<text class="er-anahtar er-uq" x="397" y="535">UQ</text>
+<text class="er-kolon" x="425" y="535">OdemeKodu</text>
+<rect class="er-kutu" x="30" y="330" width="250" height="262" rx="8"/>
+<path class="er-bas" d="M30,364 V338 a8,8 0 0 1 8,-8 H272 a8,8 0 0 1 8,8 V364 Z"/>
+<text class="er-basyazi" x="42" y="352">DestekTalebi</text>
+<text class="er-anahtar er-pk" x="42" y="381">PK</text>
+<text class="er-kolon" x="70" y="381" font-weight="700">TalepID</text>
+<line class="er-ayrac" x1="31" x2="279" y1="388" y2="388"/>
+<text class="er-anahtar er-fk" x="42" y="403">FK</text>
+<text class="er-kolon" x="70" y="403">MusteriID</text>
+<line class="er-ayrac" x1="31" x2="279" y1="410" y2="410"/>
+<text class="er-anahtar er-fk" x="42" y="425">FK</text>
+<text class="er-kolon" x="70" y="425">HizmetID</text>
+<line class="er-ayrac" x1="31" x2="279" y1="432" y2="432"/>
+<text class="er-kolon" x="70" y="447">Konu</text>
+<line class="er-ayrac" x1="31" x2="279" y1="454" y2="454"/>
+<text class="er-kolon" x="70" y="469">Mesaj</text>
+<line class="er-ayrac" x1="31" x2="279" y1="476" y2="476"/>
+<text class="er-kolon" x="70" y="491">Oncelik</text>
+<line class="er-ayrac" x1="31" x2="279" y1="498" y2="498"/>
+<text class="er-kolon" x="70" y="513">Durum</text>
+<line class="er-ayrac" x1="31" x2="279" y1="520" y2="520"/>
+<text class="er-kolon" x="70" y="535">Yanit</text>
+<line class="er-ayrac" x1="31" x2="279" y1="542" y2="542"/>
+<text class="er-kolon" x="70" y="557">OlusturmaTarihi</text>
+<line class="er-ayrac" x1="31" x2="279" y1="564" y2="564"/>
+<text class="er-kolon" x="70" y="579">KapanisTarihi</text>
+<rect class="er-kutu" x="385" y="630" width="250" height="152" rx="8"/>
+<path class="er-bas" d="M385,664 V638 a8,8 0 0 1 8,-8 H627 a8,8 0 0 1 8,8 V664 Z"/>
+<text class="er-basyazi" x="397" y="652">Odeme</text>
+<text class="er-anahtar er-pk" x="397" y="681">PK</text>
+<text class="er-kolon" x="425" y="681" font-weight="700">OdemeID</text>
+<line class="er-ayrac" x1="386" x2="634" y1="688" y2="688"/>
+<text class="er-anahtar er-fk" x="397" y="703">FK</text>
+<text class="er-kolon" x="425" y="703">FaturaID</text>
+<line class="er-ayrac" x1="386" x2="634" y1="710" y2="710"/>
+<text class="er-kolon" x="425" y="725">OdemeTarihi</text>
+<line class="er-ayrac" x1="386" x2="634" y1="732" y2="732"/>
+<text class="er-kolon" x="425" y="747">Tutar</text>
+<line class="er-ayrac" x1="386" x2="634" y1="754" y2="754"/>
+<text class="er-kolon" x="425" y="769">Yontem</text>
+<rect class="er-kutu" x="740" y="570" width="250" height="262" rx="8"/>
+<path class="er-bas" d="M740,604 V578 a8,8 0 0 1 8,-8 H982 a8,8 0 0 1 8,8 V604 Z"/>
+<text class="er-basyazi" x="752" y="592">IslemLog</text>
+<text class="er-anahtar er-pk" x="752" y="621">PK</text>
+<text class="er-kolon" x="780" y="621" font-weight="700">LogID</text>
+<line class="er-ayrac" x1="741" x2="989" y1="628" y2="628"/>
+<text class="er-kolon" x="780" y="643">Tarih</text>
+<line class="er-ayrac" x1="741" x2="989" y1="650" y2="650"/>
+<text class="er-kolon" x="780" y="665">Kaynak</text>
+<line class="er-ayrac" x1="741" x2="989" y1="672" y2="672"/>
+<text class="er-kolon" x="780" y="687">IslemTuru</text>
+<line class="er-ayrac" x1="741" x2="989" y1="694" y2="694"/>
+<text class="er-kolon" x="780" y="709">TabloAdi</text>
+<line class="er-ayrac" x1="741" x2="989" y1="716" y2="716"/>
+<text class="er-kolon" x="780" y="731">KayitID</text>
+<line class="er-ayrac" x1="741" x2="989" y1="738" y2="738"/>
+<text class="er-kolon" x="780" y="753">Aciklama</text>
+<line class="er-ayrac" x1="741" x2="989" y1="760" y2="760"/>
+<text class="er-kolon" x="780" y="775">EskiDeger</text>
+<line class="er-ayrac" x1="741" x2="989" y1="782" y2="782"/>
+<text class="er-kolon" x="780" y="797">YeniDeger</text>
+<line class="er-ayrac" x1="741" x2="989" y1="804" y2="804"/>
+<text class="er-kolon" x="780" y="819">Kullanici</text>
+<text class="er-not" x="30" y="806">Düz çizgi: zorunlu ilişki (1 — N)</text>
+<text class="er-not" x="30" y="826">Kesik çizgi: isteğe bağlı (DestekTalebi.HizmetID boş olabilir)</text>
+<text class="er-not" x="30" y="846">PK birincil anahtar · FK yabancı anahtar · UQ benzersiz</text>
+<text class="er-not" x="740" y="852">IslemLog bağımsız: TabloAdi + KayitID</text>
+</svg>

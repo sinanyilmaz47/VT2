@@ -1,0 +1,302 @@
+{
+ "surum": "Microsoft SQL Server 2022 (RTM-CU28-GDR) (KB5133578) - 16.0.4335.5 (X64)",
+ "gecen": 59,
+ "toplam": 59,
+ "sonuclar": [
+  {
+   "grup": "Fonksiyonlar",
+   "ad": "fn_SunucuBosKapasite: dolu sunucuda 0",
+   "gecti": true
+  },
+  {
+   "grup": "Fonksiyonlar",
+   "ad": "fn_SunucuBosKapasite: iptal hizmet yer tutmaz (ank-web-01: 12-2=10)",
+   "gecti": true
+  },
+  {
+   "grup": "Fonksiyonlar",
+   "ad": "fn_SunucuBosKapasite: olmayan sunucu NULL",
+   "gecti": true
+  },
+  {
+   "grup": "Fonksiyonlar",
+   "ad": "fn_FaturaKalanBorc: kısmi ödenmiş fatura (610,98 - 300 = 310,98)",
+   "gecti": true
+  },
+  {
+   "grup": "Fonksiyonlar",
+   "ad": "fn_FaturaKalanBorc: ödenmiş fatura 0, iptal fatura 0",
+   "gecti": true
+  },
+  {
+   "grup": "Fonksiyonlar",
+   "ad": "fn_GecikmeGunu: 20 gün / 5 gün / vadesi gelmemiş 0 / ödenmiş 0",
+   "gecti": true
+  },
+  {
+   "grup": "Fonksiyonlar",
+   "ad": "fn_DonemTutari: 1 ay indirimsiz, 12 ay %15, 24 ay %25",
+   "gecti": true
+  },
+  {
+   "grup": "Fonksiyonlar",
+   "ad": "fn_MusteriHizmetleri: tablo döndürür (müşteri 1 → 2 hizmet)",
+   "gecti": true
+  },
+  {
+   "grup": "Viewlar",
+   "ad": "vw_SunucuDoluluk: izm-web-01 \"Dolu\", fra-web-01 \"Bakımda\"",
+   "gecti": true
+  },
+  {
+   "grup": "Viewlar",
+   "ad": "vw_HizmetDetay: 12 hizmet, adlar birleşik",
+   "gecti": true
+  },
+  {
+   "grup": "Viewlar",
+   "ad": "vw_FaturaOzet: ödenen/kalan/gecikme hesaplanır",
+   "gecti": true
+  },
+  {
+   "grup": "Viewlar",
+   "ad": "vw_GecikmisFaturalar: 15 gün kuralı (4, 5, 11 askıya alınabilir; 6 alınamaz)",
+   "gecti": true
+  },
+  {
+   "grup": "Viewlar",
+   "ad": "vw_MusteriBorcDurumu: müşteri başına tek satır, borç toplamı",
+   "gecti": true
+  },
+  {
+   "grup": "Viewlar",
+   "ad": "vw_AylikTahsilat: ay bazında toplam = ödemelerin toplamı",
+   "gecti": true
+  },
+  {
+   "grup": "Yetki ve kısıtlar",
+   "ad": "Uygulama girişi tabloya doğrudan INSERT yapamaz (hata 229)",
+   "gecti": true
+  },
+  {
+   "grup": "Yetki ve kısıtlar",
+   "ad": "Uygulama girişi tabloyu doğrudan UPDATE/DELETE edemez (hata 229)",
+   "gecti": true
+  },
+  {
+   "grup": "Yetki ve kısıtlar",
+   "ad": "CHECK: geçersiz alan adı reddedilir (hata 547) ve müşteri kaydı da geri alınır",
+   "gecti": true
+  },
+  {
+   "grup": "Yetki ve kısıtlar",
+   "ad": "CHECK: geçersiz e-posta reddedilir (hata 547)",
+   "gecti": true
+  },
+  {
+   "grup": "Trigger: trg_Hizmet_KapasiteKontrol",
+   "ad": "Dolu sunucuya doğrudan INSERT → 50010, satır eklenmez",
+   "gecti": true
+  },
+  {
+   "grup": "Trigger: trg_Hizmet_KapasiteKontrol",
+   "ad": "Bakımdaki sunucuya doğrudan INSERT → 50011",
+   "gecti": true
+  },
+  {
+   "grup": "Trigger: trg_Hizmet_KapasiteKontrol",
+   "ad": "Yeri olan sunucuya INSERT → trigger izin verir",
+   "gecti": true
+  },
+  {
+   "grup": "Trigger: trg_Hizmet_KapasiteKontrol",
+   "ad": "Dolu sunucuya TAŞIMA (UPDATE) → 50010, hizmet eski sunucusunda kalır",
+   "gecti": true
+  },
+  {
+   "grup": "Trigger: trg_Odeme_Kontrol / trg_Fatura_Log",
+   "ad": "Faturadan fazla doğrudan ödeme → 50020, ödeme eklenmez",
+   "gecti": true
+  },
+  {
+   "grup": "Trigger: trg_Odeme_Kontrol / trg_Fatura_Log",
+   "ad": "İptal faturaya doğrudan ödeme → 50021",
+   "gecti": true
+  },
+  {
+   "grup": "Trigger: trg_Odeme_Kontrol / trg_Fatura_Log",
+   "ad": "Geçerli ödemede fatura durumu otomatik güncellenir (Kısmi → Ödendi) ve loglanır",
+   "gecti": true
+  },
+  {
+   "grup": "Trigger: trg_IslemLog_Koruma",
+   "ad": "Log satırı silinemez → 50030, satır sayısı azalmaz",
+   "gecti": true
+  },
+  {
+   "grup": "Procedure: sp_HizmetSatinAl",
+   "ad": "Yeni müşteri + hizmet + fatura tek işlemde; en boş sunucu seçilir",
+   "gecti": true
+  },
+  {
+   "grup": "Procedure: sp_HizmetSatinAl",
+   "ad": "Aynı e-posta ikinci kez alırsa yeni müşteri açılmaz",
+   "gecti": true
+  },
+  {
+   "grup": "Procedure: sp_HizmetSatinAl",
+   "ad": "Aynı alan adı ikinci kez satılamaz → 50103",
+   "gecti": true
+  },
+  {
+   "grup": "Procedure: sp_HizmetSatinAl",
+   "ad": "Geçersiz dönem → 50101; satışta olmayan paket → 50102",
+   "gecti": true
+  },
+  {
+   "grup": "Procedure: sp_HizmetSatinAl",
+   "ad": "KURAL: dolu sunucu seçilirse hizmet açılmaz → 50106, hiçbir satır kalmaz",
+   "gecti": true
+  },
+  {
+   "grup": "Procedure: sp_OdemeAl",
+   "ad": "Parça ödeme: fatura Kısmi olur",
+   "gecti": true
+  },
+  {
+   "grup": "Procedure: sp_OdemeAl",
+   "ad": "KURAL: kalan borçtan fazla ödeme alınmaz → 50205, ödeme eklenmez",
+   "gecti": true
+  },
+  {
+   "grup": "Procedure: sp_OdemeAl",
+   "ad": "Kalan tam ödenince fatura Ödendi; tekrar ödeme → 50204",
+   "gecti": true
+  },
+  {
+   "grup": "Procedure: sp_OdemeAl",
+   "ad": "Tutar 0 → 50201; olmayan fatura → 50202; iptal fatura → 50203",
+   "gecti": true
+  },
+  {
+   "grup": "Procedure: sp_OdemeAl",
+   "ad": "Geçersiz ödeme yöntemi CHECK ile reddedilir (hata 547)",
+   "gecti": true
+  },
+  {
+   "grup": "Procedure: sp_OdemeAl",
+   "ad": "Askıdaki hizmetin borcu kapanınca hizmet yeniden Aktif olur",
+   "gecti": true
+  },
+  {
+   "grup": "Procedure: sp_HizmetAskiyaAl / sp_GecikmisHizmetleriAskiyaAl",
+   "ad": "KURAL: 5 gün gecikmiş hizmet askıya alınamaz → 50303",
+   "gecti": true
+  },
+  {
+   "grup": "Procedure: sp_HizmetAskiyaAl / sp_GecikmisHizmetleriAskiyaAl",
+   "ad": "Borcu olmayan hizmet askıya alınamaz → 50303",
+   "gecti": true
+  },
+  {
+   "grup": "Procedure: sp_HizmetAskiyaAl / sp_GecikmisHizmetleriAskiyaAl",
+   "ad": "KURAL: 20 gün gecikmiş hizmet askıya alınır",
+   "gecti": true
+  },
+  {
+   "grup": "Procedure: sp_HizmetAskiyaAl / sp_GecikmisHizmetleriAskiyaAl",
+   "ad": "Zaten askıdaki hizmet → 50302; olmayan hizmet → 50301",
+   "gecti": true
+  },
+  {
+   "grup": "Procedure: sp_HizmetAskiyaAl / sp_GecikmisHizmetleriAskiyaAl",
+   "ad": "Toplu tarama (CURSOR): kalan uygun hizmetler (5 ve 11) askıya alınır, 6 alınmaz",
+   "gecti": true
+  },
+  {
+   "grup": "Procedure: sp_HizmetAskiyaAl / sp_GecikmisHizmetleriAskiyaAl",
+   "ad": "Toplu tarama ikinci kez: askıya alınacak hizmet yok",
+   "gecti": true
+  },
+  {
+   "grup": "Procedure: sp_HizmetAskiyaAl / sp_GecikmisHizmetleriAskiyaAl",
+   "ad": "Askıdaki hizmet: kısmi ödeme yetmez, borç bitince açılır",
+   "gecti": true
+  },
+  {
+   "grup": "Procedure: sp_HizmetYenile",
+   "ad": "Yenileme: bitiş 12 ay uzar, yeni fatura kesilir",
+   "gecti": true
+  },
+  {
+   "grup": "Procedure: sp_HizmetYenile",
+   "ad": "Ödenmemiş faturası varken yenilenemez → 50404",
+   "gecti": true
+  },
+  {
+   "grup": "Procedure: sp_HizmetYenile",
+   "ad": "İptal hizmet → 50403; geçersiz dönem → 50401; olmayan hizmet → 50402",
+   "gecti": true
+  },
+  {
+   "grup": "Procedure: sp_HizmetIptal / sp_HizmetTasi",
+   "ad": "İptal: hizmet İptal olur, ödenmemiş faturası iptal edilir, sunucuda yer açılır",
+   "gecti": true
+  },
+  {
+   "grup": "Procedure: sp_HizmetIptal / sp_HizmetTasi",
+   "ad": "Zaten iptal → 50412; olmayan → 50411",
+   "gecti": true
+  },
+  {
+   "grup": "Procedure: sp_HizmetIptal / sp_HizmetTasi",
+   "ad": "İptal edilen alan adı yeniden satılabilir (filtreli benzersiz indeks)",
+   "gecti": true
+  },
+  {
+   "grup": "Procedure: sp_HizmetIptal / sp_HizmetTasi",
+   "ad": "Dolu sunucuda yer açılınca taşıma başarılı olur",
+   "gecti": true
+  },
+  {
+   "grup": "Procedure: sp_HizmetIptal / sp_HizmetTasi",
+   "ad": "Bakımdaki sunucuya taşıma → 50011 (trigger); aynı sunucu → 50424; olmayan hedef → 50423",
+   "gecti": true
+  },
+  {
+   "grup": "Procedure: sp_DestekTalebiAc / sp_DestekTalebiYanitla",
+   "ad": "Talep açılır (durum Açık) ve loglanır",
+   "gecti": true
+  },
+  {
+   "grup": "Procedure: sp_DestekTalebiAc / sp_DestekTalebiYanitla",
+   "ad": "Başkasının hizmeti için talep → 50503; kısa metin → 50501; olmayan müşteri → 50502",
+   "gecti": true
+  },
+  {
+   "grup": "Procedure: sp_DestekTalebiAc / sp_DestekTalebiYanitla",
+   "ad": "Yanıtla → Yanıtlandı; kapat → Kapalı + kapanış tarihi; kapalıya yanıt → 50513",
+   "gecti": true
+  },
+  {
+   "grup": "Eşzamanlılık ve sınır durumları",
+   "ad": "Aynı faturaya aynı anda 6 tam ödeme: yalnız 1 tanesi kabul edilir",
+   "gecti": true
+  },
+  {
+   "grup": "Eşzamanlılık ve sınır durumları",
+   "ad": "Son boş yere aynı anda 6 sipariş: yalnız 1 tanesi açılır",
+   "gecti": true
+  },
+  {
+   "grup": "Eşzamanlılık ve sınır durumları",
+   "ad": "KURAL: tüm aktif sunucular dolunca satın alma → 50104",
+   "gecti": true
+  },
+  {
+   "grup": "Procedure: sp_DemoSifirla",
+   "ad": "Sıfırlama: tablolar başlangıç sayılarına döner, sayaçlar 1’den başlar",
+   "gecti": true
+  }
+ ]
+}
