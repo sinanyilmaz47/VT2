@@ -7,7 +7,6 @@ süreçlerini **SQL Server (T-SQL)** üzerinde yürüten veritabanı ve onu kull
 
 | Ne | Nerede |
 |---|---|
-| **Proje raporu (PDF, 50 sayfa)** | [`Rapor.pdf`](Rapor.pdf) |
 | Uygulama dokümantasyonu | bu sayfa (README) |
 | Veritabanı kodları (T-SQL) | [`sql/`](sql/) — tek dosyada: [`sql/tum_kurulum.sql`](sql/tum_kurulum.sql) |
 | Web uygulaması kodları | [`server/`](server/) (Node.js / Express), [`public/`](public/) (HTML, CSS, JS) |
@@ -82,8 +81,7 @@ server/     app.js (Express, API)   db.js (bağlantı)   eylemler.js (paneldeki 
 public/     index.html (ana sayfa)  panel.html (veritabanı paneli)  css/  js/  img/er.svg
 scripts/    kur.js (kurulum)  sifre.js (panel parolası)  birlestir.js (tum_kurulum.sql üretir)
 test/       test.js (veritabanı testleri)  api-test.js (HTTP testleri)
-Rapor.pdf   proje raporu
-docs/       rapor.pdf  rapor.html  sunum-sorulari.md  test-sonuclari.md  ekran/ (ekran görüntüleri)
+docs/       sunum-sorulari.md  test-sonuclari.md  ekran/ (ekran görüntüleri)
 ```
 
 ## Web uygulaması

@@ -1,3 +1,7 @@
 node_modules/
 .env
 *.log
+Rapor.pdf
+docs/rapor.pdf
+docs/rapor.html
+docs/rapor.css
